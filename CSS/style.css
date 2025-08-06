@@ -1,0 +1,147 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Cores principais do tema */
+:root {
+    --primary: #00BFA6;
+    --secondary: #00CFFF;
+    --background: #F4F9FF;
+    --text: #333;
+    --white: #ffffff;
+    --dark: #222;
+    --accent: #FF6F61;
+}
+
+/* Corpo da página */
+body {
+    background-color: var(--background);
+    color: var(--text);
+}
+
+/* Header */
+header {
+    background: var(--primary);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--white);
+    box-shadow: 0 10px 4px rgba(0, 0, 0, 0.1);
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header .search-bar input {
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: none;
+    width: 250px;
+}
+
+/* Menu lateral */
+.sidebar {
+    background: var(--secondary);
+    width: 220px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 80px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    padding: 15px 20px;
+    color: var(--white);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sidebar ul li:hover {
+    background-color: var(--accent);
+}
+
+/* Conteúdo principal com fundo de imagem */
+main {
+    margin-left: 10px;
+    padding: 0px;
+    min-height: 89vh;
+    background : linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url('../img/fundo.jpg') no-repeat center center;
+         filter: brightness(89%);
+    background-size: cover;
+    color: #fff;
+}
+
+main h2,
+main p {
+    color: #fff;
+}
+
+/* Botões */
+button,
+.btn {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+button:hover,
+.btn:hover {
+    background-color: var(--accent);
+    color: var(--white);
+}
+
+/* Tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: var(--white);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    color: var(--text);
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    header .search-bar input {
+        width: 150px;
+    }
+}
